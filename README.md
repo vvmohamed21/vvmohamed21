@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="profile-banner.png" alt="Mohamed Nour - AboAlnur Banner" width="100%" />
+  <img src="profile-banner.png?v=2" alt="Mohamed Nour - AboAlnur Banner" width="100%" />
 </p>
 
 <h1 align="center">Hi there, I'm Mohamed Nour (محمد نور) 👋</h1>
