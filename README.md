@@ -111,7 +111,7 @@
 </p>
 
 <p align="center">
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=vvmohamed21&bg_color=0b1220&color=7dd3fc&line=38bdf8&point=f8fafc&area=true&area_color=0e7490&hide_border=true" alt="Activity Graph" />
+  <img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vvmohamed21&theme=tokyonight" alt="Activity Graph" />
 </p>
 
 ---
